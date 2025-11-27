@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\src\slist_wc.c" />
+    <ClCompile Include="..\..\src\terminal.c" />
+    <ClCompile Include="..\..\src\tool_bname.c" />
+    <ClCompile Include="..\..\src\tool_cb_dbg.c" />
+    <ClCompile Include="..\..\src\tool_cb_hdr.c" />
+    <ClCompile Include="..\..\src\tool_cb_prg.c" />
+    <ClCompile Include="..\..\src\tool_cb_rea.c" />
+    <ClCompile Include="..\..\src\tool_cb_see.c" />
+    <ClCompile Include="..\..\src\tool_cb_soc.c" />
+    <ClCompile Include="..\..\src\tool_cb_wrt.c" />
+    <ClCompile Include="..\..\src\tool_cfgable.c" />
+    <ClCompile Include="..\..\src\tool_dirhie.c" />
+    <ClCompile Include="..\..\src\tool_doswin.c" />
+    <ClCompile Include="..\..\src\tool_easysrc.c" />
+    <ClCompile Include="..\..\src\tool_filetime.c" />
+    <ClCompile Include="..\..\src\tool_findfile.c" />
+    <ClCompile Include="..\..\src\tool_formparse.c" />
+    <ClCompile Include="..\..\src\tool_getparam.c" />
+    <ClCompile Include="..\..\src\tool_getpass.c" />
+    <ClCompile Include="..\..\src\tool_help.c" />
+    <ClCompile Include="..\..\src\tool_helpers.c" />
+    <ClCompile Include="..\..\src\tool_hugehelp.c" />
+    <ClCompile Include="..\..\src\tool_ipfs.c" />
+    <ClCompile Include="..\..\src\tool_libinfo.c" />
+    <ClCompile Include="..\..\src\tool_listhelp.c" />
+    <ClCompile Include="..\..\src\tool_main.c" />
+    <ClCompile Include="..\..\src\tool_msgs.c" />
+    <ClCompile Include="..\..\src\tool_operate.c" />
+    <ClCompile Include="..\..\src\tool_operhlp.c" />
+    <ClCompile Include="..\..\src\tool_paramhlp.c" />
+    <ClCompile Include="..\..\src\tool_parsecfg.c" />
+    <ClCompile Include="..\..\src\tool_progress.c" />
+    <ClCompile Include="..\..\src\tool_setopt.c" />
+    <ClCompile Include="..\..\src\tool_sleep.c" />
+    <ClCompile Include="..\..\src\tool_ssls.c" />
+    <ClCompile Include="..\..\src\tool_stderr.c" />
+    <ClCompile Include="..\..\src\tool_strdup.c" />
+    <ClCompile Include="..\..\src\tool_urlglob.c" />
+    <ClCompile Include="..\..\src\tool_util.c" />
+    <ClCompile Include="..\..\src\tool_vms.c" />
+    <ClCompile Include="..\..\src\tool_writeout.c" />
+    <ClCompile Include="..\..\src\tool_writeout_json.c" />
+    <ClCompile Include="..\..\src\tool_xattr.c" />
+    <ClCompile Include="..\..\src\var.c" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\src\slist_wc.h" />
+    <ClInclude Include="..\..\src\terminal.h" />
+    <ClInclude Include="..\..\src\tool_binmode.h" />
+    <ClInclude Include="..\..\src\tool_bname.h" />
+    <ClInclude Include="..\..\src\tool_cb_dbg.h" />
+    <ClInclude Include="..\..\src\tool_cb_hdr.h" />
+    <ClInclude Include="..\..\src\tool_cb_prg.h" />
+    <ClInclude Include="..\..\src\tool_cb_rea.h" />
+    <ClInclude Include="..\..\src\tool_cb_see.h" />
+    <ClInclude Include="..\..\src\tool_cb_soc.h" />
+    <ClInclude Include="..\..\src\tool_cb_wrt.h" />
+    <ClInclude Include="..\..\src\tool_cfgable.h" />
+    <ClInclude Include="..\..\src\tool_dirhie.h" />
+    <ClInclude Include="..\..\src\tool_doswin.h" />
+    <ClInclude Include="..\..\src\tool_easysrc.h" />
+    <ClInclude Include="..\..\src\tool_filetime.h" />
+    <ClInclude Include="..\..\src\tool_findfile.h" />
+    <ClInclude Include="..\..\src\tool_formparse.h" />
+    <ClInclude Include="..\..\src\tool_getparam.h" />
+    <ClInclude Include="..\..\src\tool_getpass.h" />
+    <ClInclude Include="..\..\src\tool_help.h" />
+    <ClInclude Include="..\..\src\tool_helpers.h" />
+    <ClInclude Include="..\..\src\tool_hugehelp.h" />
+    <ClInclude Include="..\..\src\tool_ipfs.h" />
+    <ClInclude Include="..\..\src\tool_libinfo.h" />
+    <ClInclude Include="..\..\src\tool_main.h" />
+    <ClInclude Include="..\..\src\tool_msgs.h" />
+    <ClInclude Include="..\..\src\tool_operate.h" />
+    <ClInclude Include="..\..\src\tool_operhlp.h" />
+    <ClInclude Include="..\..\src\tool_paramhlp.h" />
+    <ClInclude Include="..\..\src\tool_parsecfg.h" />
+    <ClInclude Include="..\..\src\tool_progress.h" />
+    <ClInclude Include="..\..\src\tool_sdecls.h" />
+    <ClInclude Include="..\..\src\tool_setopt.h" />
+    <ClInclude Include="..\..\src\tool_setup.h" />
+    <ClInclude Include="..\..\src\tool_sleep.h" />
+    <ClInclude Include="..\..\src\tool_ssls.h" />
+    <ClInclude Include="..\..\src\tool_stderr.h" />
+    <ClInclude Include="..\..\src\tool_strdup.h" />
+    <ClInclude Include="..\..\src\tool_urlglob.h" />
+    <ClInclude Include="..\..\src\tool_util.h" />
+    <ClInclude Include="..\..\src\tool_version.h" />
+    <ClInclude Include="..\..\src\tool_vms.h" />
+    <ClInclude Include="..\..\src\tool_writeout.h" />
+    <ClInclude Include="..\..\src\tool_writeout_json.h" />
+    <ClInclude Include="..\..\src\tool_xattr.h" />
+    <ClInclude Include="..\..\src\var.h" />
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{4e2de92c-1e41-48ba-8e14-d699e90bcaa9}</ProjectGuid>
+    <RootNamespace>curl</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v142</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <IncludePath>$(ProjectDir)../../include;$(ProjectDir)../../lib;$(IncludePath)</IncludePath>
+    <LibraryPath>$(SolutionDir)$(Platform)\$(Configuration)\;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;_CRT_SECURE_NO_WARNINGS;_CRT_NONSTDC_NO_WARNINGS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>libcurl.lib;ws2_32.lib;wldap32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

@@ -528,7 +528,11 @@ ParameterError proto2num(struct OperationConfig *config,
   for(proto = 0; protoset[proto] && !result; proto++)
     result = curlx_dyn_addf(&obuf, "%s,", protoset[proto]);
   free((char *) protoset);
+#ifdef Curl_dyn_setlen
   curlx_dyn_setlen(&obuf, curlx_dyn_len(&obuf) - 1);
+#else
+  Curl_dyn_setlen(&obuf, curlx_dyn_len(&obuf) - 1);
+#endif
   free(*ostr);
   *ostr = curlx_dyn_ptr(&obuf);
 

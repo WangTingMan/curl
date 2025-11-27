@@ -1,0 +1,678 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="source">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="header">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="source\vauth">
+      <UniqueIdentifier>{32bcd384-86da-4a49-8214-5add44e5b33f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="source\vquic">
+      <UniqueIdentifier>{8f7c0b3e-589c-4a3a-b596-15ed3f33f4dc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="source\vssh">
+      <UniqueIdentifier>{b64b128d-2cf4-44c9-9c79-ecac87d00c7a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="source\vtls">
+      <UniqueIdentifier>{27f86e3a-7c98-46c7-8111-4e02bde6cbf6}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\lib\vauth\cleartext.c">
+      <Filter>source\vauth</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\vauth\cram.c">
+      <Filter>source\vauth</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\vauth\digest.c">
+      <Filter>source\vauth</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\vauth\digest_sspi.c">
+      <Filter>source\vauth</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\vauth\gsasl.c">
+      <Filter>source\vauth</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\vauth\krb5_gssapi.c">
+      <Filter>source\vauth</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\vauth\krb5_sspi.c">
+      <Filter>source\vauth</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\vauth\ntlm.c">
+      <Filter>source\vauth</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\vauth\ntlm_sspi.c">
+      <Filter>source\vauth</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\vauth\oauth2.c">
+      <Filter>source\vauth</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\vauth\spnego_gssapi.c">
+      <Filter>source\vauth</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\vauth\spnego_sspi.c">
+      <Filter>source\vauth</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\vauth\vauth.c">
+      <Filter>source\vauth</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\vquic\curl_msh3.c">
+      <Filter>source\vquic</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\vquic\curl_ngtcp2.c">
+      <Filter>source\vquic</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\vquic\curl_osslq.c">
+      <Filter>source\vquic</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\vquic\curl_quiche.c">
+      <Filter>source\vquic</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\vquic\vquic.c">
+      <Filter>source\vquic</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\vquic\vquic-tls.c">
+      <Filter>source\vquic</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\vssh\curl_path.c">
+      <Filter>source\vssh</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\vssh\libssh.c">
+      <Filter>source\vssh</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\vssh\libssh2.c">
+      <Filter>source\vssh</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\vssh\wolfssh.c">
+      <Filter>source\vssh</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\vtls\bearssl.c">
+      <Filter>source\vtls</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\vtls\cipher_suite.c">
+      <Filter>source\vtls</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\vtls\gtls.c">
+      <Filter>source\vtls</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\vtls\hostcheck.c">
+      <Filter>source\vtls</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\vtls\keylog.c">
+      <Filter>source\vtls</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\vtls\mbedtls.c">
+      <Filter>source\vtls</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\vtls\mbedtls_threadlock.c">
+      <Filter>source\vtls</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\vtls\openssl.c">
+      <Filter>source\vtls</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\vtls\rustls.c">
+      <Filter>source\vtls</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\vtls\schannel.c">
+      <Filter>source\vtls</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\vtls\schannel_verify.c">
+      <Filter>source\vtls</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\vtls\sectransp.c">
+      <Filter>source\vtls</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\vtls\vtls.c">
+      <Filter>source\vtls</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\vtls\vtls_scache.c">
+      <Filter>source\vtls</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\vtls\vtls_spack.c">
+      <Filter>source\vtls</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\vtls\wolfssl.c">
+      <Filter>source\vtls</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\vtls\x509asn1.c">
+      <Filter>source\vtls</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\altsvc.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\amigaos.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\asyn-ares.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\asyn-thread.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\base64.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\bufq.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\bufref.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\cf-h1-proxy.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\cf-h2-proxy.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\cf-haproxy.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\cf-https-connect.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\cfilters.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\cf-socket.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\conncache.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\connect.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\content_encoding.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\cookie.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\curl_addrinfo.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\curl_des.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\curl_endian.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\curl_fnmatch.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\curl_get_line.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\curl_gethostname.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\curl_gssapi.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\curl_memrchr.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\curl_multibyte.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\curl_ntlm_core.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\curl_range.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\curl_rtmp.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\curl_sasl.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\curl_sha512_256.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\curl_sspi.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\curl_threads.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\curl_trc.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\cw-out.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\dict.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\dllmain.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\doh.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\dynbuf.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\dynhds.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\easy.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\easygetopt.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\easyoptions.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\escape.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\file.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\fileinfo.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\fopen.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\formdata.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\ftp.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\ftplistparser.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\getenv.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\getinfo.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\gopher.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\hash.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\headers.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\hmac.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\hostasyn.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\hostip.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\hostip4.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\hostip6.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\hostsyn.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\hsts.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\http.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\http_aws_sigv4.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\http_chunks.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\http_digest.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\http_negotiate.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\http_ntlm.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\http_proxy.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\http1.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\http2.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\httpsrr.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\idn.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\if2ip.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\imap.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\inet_ntop.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\inet_pton.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\krb5.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\ldap.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\llist.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\macos.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\md4.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\md5.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\memdebug.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\mime.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\mprintf.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\mqtt.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\multi.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\netrc.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\nonblock.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\noproxy.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\openldap.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\parsedate.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\pingpong.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\pop3.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\progress.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\psl.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\rand.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\rename.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\request.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\rtsp.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\select.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\sendf.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\setopt.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\sha256.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\share.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\slist.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\smb.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\smtp.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\socketpair.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\socks.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\socks_gssapi.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\socks_sspi.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\speedcheck.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\splay.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\strcase.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\strdup.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\strerror.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\strparse.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\strtok.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\strtoofft.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\system_win32.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\telnet.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\tftp.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\timediff.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\timeval.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\transfer.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\url.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\urlapi.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\version.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\version_win32.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\warnless.c">
+      <Filter>source</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\lib\ws.c">
+      <Filter>source</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\lib\vauth\digest.h">
+      <Filter>source\vauth</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\lib\vauth\ntlm.h">
+      <Filter>source\vauth</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\lib\vauth\vauth.h">
+      <Filter>source\vauth</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\lib\vquic\curl_msh3.h">
+      <Filter>source\vquic</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\lib\vquic\curl_ngtcp2.h">
+      <Filter>source\vquic</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\lib\vquic\curl_osslq.h">
+      <Filter>source\vquic</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\lib\vquic\curl_quiche.h">
+      <Filter>source\vquic</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\lib\vquic\vquic.h">
+      <Filter>source\vquic</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\lib\vquic\vquic_int.h">
+      <Filter>source\vquic</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\lib\vquic\vquic-tls.h">
+      <Filter>source\vquic</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\lib\vssh\curl_path.h">
+      <Filter>source\vssh</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\lib\vssh\ssh.h">
+      <Filter>source\vssh</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\lib\vtls\bearssl.h">
+      <Filter>source\vtls</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\lib\vtls\cipher_suite.h">
+      <Filter>source\vtls</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\lib\vtls\gtls.h">
+      <Filter>source\vtls</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\lib\vtls\hostcheck.h">
+      <Filter>source\vtls</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\lib\vtls\keylog.h">
+      <Filter>source\vtls</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\lib\vtls\mbedtls.h">
+      <Filter>source\vtls</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\lib\vtls\mbedtls_threadlock.h">
+      <Filter>source\vtls</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\lib\vtls\openssl.h">
+      <Filter>source\vtls</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\lib\vtls\rustls.h">
+      <Filter>source\vtls</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\lib\vtls\schannel.h">
+      <Filter>source\vtls</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\lib\vtls\schannel_int.h">
+      <Filter>source\vtls</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\lib\vtls\sectransp.h">
+      <Filter>source\vtls</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\lib\vtls\vtls.h">
+      <Filter>source\vtls</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\lib\vtls\vtls_int.h">
+      <Filter>source\vtls</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\lib\vtls\vtls_scache.h">
+      <Filter>source\vtls</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\lib\vtls\vtls_spack.h">
+      <Filter>source\vtls</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\lib\vtls\wolfssl.h">
+      <Filter>source\vtls</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\lib\vtls\x509asn1.h">
+      <Filter>source\vtls</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\curl\curl.h">
+      <Filter>header</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\curl\curlver.h">
+      <Filter>header</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\curl\easy.h">
+      <Filter>header</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\curl\header.h">
+      <Filter>header</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\curl\mprintf.h">
+      <Filter>header</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\curl\multi.h">
+      <Filter>header</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\curl\options.h">
+      <Filter>header</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\curl\stdcheaders.h">
+      <Filter>header</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\curl\system.h">
+      <Filter>header</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\curl\typecheck-gcc.h">
+      <Filter>header</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\curl\urlapi.h">
+      <Filter>header</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\include\curl\websockets.h">
+      <Filter>header</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

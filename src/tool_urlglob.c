@@ -32,6 +32,7 @@
 
 #include "memdebug.h" /* keep this as LAST include */
 
+
 #define GLOBERROR(string, column, code) \
   glob->error = string, glob->pos = column, code
 

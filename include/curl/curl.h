@@ -137,6 +137,14 @@ typedef void CURLSH;
 #  define CURL_EXTERN
 #endif
 
+#ifndef CURL_STATICLIB
+#  if defined(LIBCURL_EXPORTS)
+#    define CURL_EXTERN_EXT_API __declspec(dllexport)
+#  else
+#    define CURL_EXTERN_EXT_API __declspec(dllimport)
+#  endif
+#endif
+
 #ifndef curl_socket_typedef
 /* socket typedef */
 #if defined(_WIN32) && !defined(__LWIP_OPT_H__) && !defined(LWIP_HDR_OPT_H)

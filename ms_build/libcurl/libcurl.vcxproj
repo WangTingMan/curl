@@ -1,0 +1,364 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\lib\altsvc.c" />
+    <ClCompile Include="..\..\lib\amigaos.c" />
+    <ClCompile Include="..\..\lib\asyn-ares.c" />
+    <ClCompile Include="..\..\lib\asyn-thread.c" />
+    <ClCompile Include="..\..\lib\base64.c" />
+    <ClCompile Include="..\..\lib\bufq.c" />
+    <ClCompile Include="..\..\lib\bufref.c" />
+    <ClCompile Include="..\..\lib\cf-h1-proxy.c" />
+    <ClCompile Include="..\..\lib\cf-h2-proxy.c" />
+    <ClCompile Include="..\..\lib\cf-haproxy.c" />
+    <ClCompile Include="..\..\lib\cf-https-connect.c" />
+    <ClCompile Include="..\..\lib\cf-socket.c" />
+    <ClCompile Include="..\..\lib\cfilters.c" />
+    <ClCompile Include="..\..\lib\conncache.c" />
+    <ClCompile Include="..\..\lib\connect.c" />
+    <ClCompile Include="..\..\lib\content_encoding.c" />
+    <ClCompile Include="..\..\lib\cookie.c" />
+    <ClCompile Include="..\..\lib\curl_addrinfo.c" />
+    <ClCompile Include="..\..\lib\curl_des.c" />
+    <ClCompile Include="..\..\lib\curl_endian.c" />
+    <ClCompile Include="..\..\lib\curl_fnmatch.c" />
+    <ClCompile Include="..\..\lib\curl_gethostname.c" />
+    <ClCompile Include="..\..\lib\curl_get_line.c" />
+    <ClCompile Include="..\..\lib\curl_gssapi.c" />
+    <ClCompile Include="..\..\lib\curl_memrchr.c" />
+    <ClCompile Include="..\..\lib\curl_multibyte.c" />
+    <ClCompile Include="..\..\lib\curl_ntlm_core.c" />
+    <ClCompile Include="..\..\lib\curl_range.c" />
+    <ClCompile Include="..\..\lib\curl_rtmp.c" />
+    <ClCompile Include="..\..\lib\curl_sasl.c" />
+    <ClCompile Include="..\..\lib\curl_sha512_256.c" />
+    <ClCompile Include="..\..\lib\curl_sspi.c" />
+    <ClCompile Include="..\..\lib\curl_threads.c" />
+    <ClCompile Include="..\..\lib\curl_trc.c" />
+    <ClCompile Include="..\..\lib\cw-out.c" />
+    <ClCompile Include="..\..\lib\dict.c" />
+    <ClCompile Include="..\..\lib\dllmain.c" />
+    <ClCompile Include="..\..\lib\doh.c" />
+    <ClCompile Include="..\..\lib\dynbuf.c" />
+    <ClCompile Include="..\..\lib\dynhds.c" />
+    <ClCompile Include="..\..\lib\easy.c" />
+    <ClCompile Include="..\..\lib\easygetopt.c" />
+    <ClCompile Include="..\..\lib\easyoptions.c" />
+    <ClCompile Include="..\..\lib\escape.c" />
+    <ClCompile Include="..\..\lib\file.c" />
+    <ClCompile Include="..\..\lib\fileinfo.c" />
+    <ClCompile Include="..\..\lib\fopen.c" />
+    <ClCompile Include="..\..\lib\formdata.c" />
+    <ClCompile Include="..\..\lib\ftp.c" />
+    <ClCompile Include="..\..\lib\ftplistparser.c" />
+    <ClCompile Include="..\..\lib\getenv.c" />
+    <ClCompile Include="..\..\lib\getinfo.c" />
+    <ClCompile Include="..\..\lib\gopher.c" />
+    <ClCompile Include="..\..\lib\hash.c" />
+    <ClCompile Include="..\..\lib\headers.c" />
+    <ClCompile Include="..\..\lib\hmac.c" />
+    <ClCompile Include="..\..\lib\hostasyn.c" />
+    <ClCompile Include="..\..\lib\hostip.c" />
+    <ClCompile Include="..\..\lib\hostip4.c" />
+    <ClCompile Include="..\..\lib\hostip6.c" />
+    <ClCompile Include="..\..\lib\hostsyn.c" />
+    <ClCompile Include="..\..\lib\hsts.c" />
+    <ClCompile Include="..\..\lib\http.c" />
+    <ClCompile Include="..\..\lib\http1.c" />
+    <ClCompile Include="..\..\lib\http2.c" />
+    <ClCompile Include="..\..\lib\httpsrr.c" />
+    <ClCompile Include="..\..\lib\http_aws_sigv4.c" />
+    <ClCompile Include="..\..\lib\http_chunks.c" />
+    <ClCompile Include="..\..\lib\http_digest.c" />
+    <ClCompile Include="..\..\lib\http_negotiate.c" />
+    <ClCompile Include="..\..\lib\http_ntlm.c" />
+    <ClCompile Include="..\..\lib\http_proxy.c" />
+    <ClCompile Include="..\..\lib\idn.c" />
+    <ClCompile Include="..\..\lib\if2ip.c" />
+    <ClCompile Include="..\..\lib\imap.c" />
+    <ClCompile Include="..\..\lib\inet_ntop.c" />
+    <ClCompile Include="..\..\lib\inet_pton.c" />
+    <ClCompile Include="..\..\lib\krb5.c" />
+    <ClCompile Include="..\..\lib\ldap.c" />
+    <ClCompile Include="..\..\lib\llist.c" />
+    <ClCompile Include="..\..\lib\macos.c" />
+    <ClCompile Include="..\..\lib\md4.c" />
+    <ClCompile Include="..\..\lib\md5.c" />
+    <ClCompile Include="..\..\lib\memdebug.c" />
+    <ClCompile Include="..\..\lib\mime.c" />
+    <ClCompile Include="..\..\lib\mprintf.c" />
+    <ClCompile Include="..\..\lib\mqtt.c" />
+    <ClCompile Include="..\..\lib\multi.c" />
+    <ClCompile Include="..\..\lib\netrc.c" />
+    <ClCompile Include="..\..\lib\nonblock.c" />
+    <ClCompile Include="..\..\lib\noproxy.c" />
+    <ClCompile Include="..\..\lib\openldap.c" />
+    <ClCompile Include="..\..\lib\parsedate.c" />
+    <ClCompile Include="..\..\lib\pingpong.c" />
+    <ClCompile Include="..\..\lib\pop3.c" />
+    <ClCompile Include="..\..\lib\progress.c" />
+    <ClCompile Include="..\..\lib\psl.c" />
+    <ClCompile Include="..\..\lib\rand.c" />
+    <ClCompile Include="..\..\lib\rename.c" />
+    <ClCompile Include="..\..\lib\request.c" />
+    <ClCompile Include="..\..\lib\rtsp.c" />
+    <ClCompile Include="..\..\lib\select.c" />
+    <ClCompile Include="..\..\lib\sendf.c" />
+    <ClCompile Include="..\..\lib\setopt.c" />
+    <ClCompile Include="..\..\lib\sha256.c" />
+    <ClCompile Include="..\..\lib\share.c" />
+    <ClCompile Include="..\..\lib\slist.c" />
+    <ClCompile Include="..\..\lib\smb.c" />
+    <ClCompile Include="..\..\lib\smtp.c" />
+    <ClCompile Include="..\..\lib\socketpair.c" />
+    <ClCompile Include="..\..\lib\socks.c" />
+    <ClCompile Include="..\..\lib\socks_gssapi.c" />
+    <ClCompile Include="..\..\lib\socks_sspi.c" />
+    <ClCompile Include="..\..\lib\speedcheck.c" />
+    <ClCompile Include="..\..\lib\splay.c" />
+    <ClCompile Include="..\..\lib\strcase.c" />
+    <ClCompile Include="..\..\lib\strdup.c" />
+    <ClCompile Include="..\..\lib\strerror.c" />
+    <ClCompile Include="..\..\lib\strparse.c" />
+    <ClCompile Include="..\..\lib\strtok.c" />
+    <ClCompile Include="..\..\lib\strtoofft.c" />
+    <ClCompile Include="..\..\lib\system_win32.c" />
+    <ClCompile Include="..\..\lib\telnet.c" />
+    <ClCompile Include="..\..\lib\tftp.c" />
+    <ClCompile Include="..\..\lib\timediff.c" />
+    <ClCompile Include="..\..\lib\timeval.c" />
+    <ClCompile Include="..\..\lib\transfer.c" />
+    <ClCompile Include="..\..\lib\url.c" />
+    <ClCompile Include="..\..\lib\urlapi.c" />
+    <ClCompile Include="..\..\lib\vauth\cleartext.c" />
+    <ClCompile Include="..\..\lib\vauth\cram.c" />
+    <ClCompile Include="..\..\lib\vauth\digest.c" />
+    <ClCompile Include="..\..\lib\vauth\digest_sspi.c" />
+    <ClCompile Include="..\..\lib\vauth\gsasl.c" />
+    <ClCompile Include="..\..\lib\vauth\krb5_gssapi.c" />
+    <ClCompile Include="..\..\lib\vauth\krb5_sspi.c" />
+    <ClCompile Include="..\..\lib\vauth\ntlm.c" />
+    <ClCompile Include="..\..\lib\vauth\ntlm_sspi.c" />
+    <ClCompile Include="..\..\lib\vauth\oauth2.c" />
+    <ClCompile Include="..\..\lib\vauth\spnego_gssapi.c" />
+    <ClCompile Include="..\..\lib\vauth\spnego_sspi.c" />
+    <ClCompile Include="..\..\lib\vauth\vauth.c" />
+    <ClCompile Include="..\..\lib\version.c" />
+    <ClCompile Include="..\..\lib\version_win32.c" />
+    <ClCompile Include="..\..\lib\vquic\curl_msh3.c" />
+    <ClCompile Include="..\..\lib\vquic\curl_ngtcp2.c" />
+    <ClCompile Include="..\..\lib\vquic\curl_osslq.c" />
+    <ClCompile Include="..\..\lib\vquic\curl_quiche.c" />
+    <ClCompile Include="..\..\lib\vquic\vquic-tls.c" />
+    <ClCompile Include="..\..\lib\vquic\vquic.c" />
+    <ClCompile Include="..\..\lib\vssh\curl_path.c" />
+    <ClCompile Include="..\..\lib\vssh\libssh.c" />
+    <ClCompile Include="..\..\lib\vssh\libssh2.c" />
+    <ClCompile Include="..\..\lib\vssh\wolfssh.c" />
+    <ClCompile Include="..\..\lib\vtls\bearssl.c" />
+    <ClCompile Include="..\..\lib\vtls\cipher_suite.c" />
+    <ClCompile Include="..\..\lib\vtls\gtls.c" />
+    <ClCompile Include="..\..\lib\vtls\hostcheck.c" />
+    <ClCompile Include="..\..\lib\vtls\keylog.c" />
+    <ClCompile Include="..\..\lib\vtls\mbedtls.c" />
+    <ClCompile Include="..\..\lib\vtls\mbedtls_threadlock.c" />
+    <ClCompile Include="..\..\lib\vtls\openssl.c" />
+    <ClCompile Include="..\..\lib\vtls\rustls.c" />
+    <ClCompile Include="..\..\lib\vtls\schannel.c" />
+    <ClCompile Include="..\..\lib\vtls\schannel_verify.c" />
+    <ClCompile Include="..\..\lib\vtls\sectransp.c" />
+    <ClCompile Include="..\..\lib\vtls\vtls.c" />
+    <ClCompile Include="..\..\lib\vtls\vtls_scache.c" />
+    <ClCompile Include="..\..\lib\vtls\vtls_spack.c" />
+    <ClCompile Include="..\..\lib\vtls\wolfssl.c" />
+    <ClCompile Include="..\..\lib\vtls\x509asn1.c" />
+    <ClCompile Include="..\..\lib\warnless.c" />
+    <ClCompile Include="..\..\lib\ws.c" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\include\curl\curl.h" />
+    <ClInclude Include="..\..\include\curl\curlver.h" />
+    <ClInclude Include="..\..\include\curl\easy.h" />
+    <ClInclude Include="..\..\include\curl\header.h" />
+    <ClInclude Include="..\..\include\curl\mprintf.h" />
+    <ClInclude Include="..\..\include\curl\multi.h" />
+    <ClInclude Include="..\..\include\curl\options.h" />
+    <ClInclude Include="..\..\include\curl\stdcheaders.h" />
+    <ClInclude Include="..\..\include\curl\system.h" />
+    <ClInclude Include="..\..\include\curl\typecheck-gcc.h" />
+    <ClInclude Include="..\..\include\curl\urlapi.h" />
+    <ClInclude Include="..\..\include\curl\websockets.h" />
+    <ClInclude Include="..\..\lib\vauth\digest.h" />
+    <ClInclude Include="..\..\lib\vauth\ntlm.h" />
+    <ClInclude Include="..\..\lib\vauth\vauth.h" />
+    <ClInclude Include="..\..\lib\vquic\curl_msh3.h" />
+    <ClInclude Include="..\..\lib\vquic\curl_ngtcp2.h" />
+    <ClInclude Include="..\..\lib\vquic\curl_osslq.h" />
+    <ClInclude Include="..\..\lib\vquic\curl_quiche.h" />
+    <ClInclude Include="..\..\lib\vquic\vquic-tls.h" />
+    <ClInclude Include="..\..\lib\vquic\vquic.h" />
+    <ClInclude Include="..\..\lib\vquic\vquic_int.h" />
+    <ClInclude Include="..\..\lib\vssh\curl_path.h" />
+    <ClInclude Include="..\..\lib\vssh\ssh.h" />
+    <ClInclude Include="..\..\lib\vtls\bearssl.h" />
+    <ClInclude Include="..\..\lib\vtls\cipher_suite.h" />
+    <ClInclude Include="..\..\lib\vtls\gtls.h" />
+    <ClInclude Include="..\..\lib\vtls\hostcheck.h" />
+    <ClInclude Include="..\..\lib\vtls\keylog.h" />
+    <ClInclude Include="..\..\lib\vtls\mbedtls.h" />
+    <ClInclude Include="..\..\lib\vtls\mbedtls_threadlock.h" />
+    <ClInclude Include="..\..\lib\vtls\openssl.h" />
+    <ClInclude Include="..\..\lib\vtls\rustls.h" />
+    <ClInclude Include="..\..\lib\vtls\schannel.h" />
+    <ClInclude Include="..\..\lib\vtls\schannel_int.h" />
+    <ClInclude Include="..\..\lib\vtls\sectransp.h" />
+    <ClInclude Include="..\..\lib\vtls\vtls.h" />
+    <ClInclude Include="..\..\lib\vtls\vtls_int.h" />
+    <ClInclude Include="..\..\lib\vtls\vtls_scache.h" />
+    <ClInclude Include="..\..\lib\vtls\vtls_spack.h" />
+    <ClInclude Include="..\..\lib\vtls\wolfssl.h" />
+    <ClInclude Include="..\..\lib\vtls\x509asn1.h" />
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{5835d958-e109-43a7-95ee-79fcb970a24d}</ProjectGuid>
+    <RootNamespace>libcurl</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v142</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <IncludePath>$(ProjectDir)../../include;$(ProjectDir)../../lib;$(IncludePath)</IncludePath>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;LIBCURL_EXPORTS;_WINDOWS;_USRDLL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;LIBCURL_EXPORTS;_WINDOWS;_USRDLL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;LIBCURL_EXPORTS;_WINDOWS;_USRDLL;BUILDING_LIBCURL;_CRT_NONSTDC_NO_WARNINGS;_CRT_SECURE_NO_WARNINGS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+      <AdditionalDependencies>ws2_32.lib;wldap32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;LIBCURL_EXPORTS;_WINDOWS;_USRDLL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+    </Link>
+  </ItemDefinitionGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

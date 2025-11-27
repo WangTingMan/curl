@@ -23,6 +23,7 @@
  * SPDX-License-Identifier: curl
  *
  ***************************************************************************/
+#include "curl/curl.h"
 
 #if defined(BUILDING_LIBCURL) && !defined(CURL_NO_OLDIES)
 #define CURL_NO_OLDIES
@@ -472,9 +473,9 @@
 #  define LSEEK_ERROR                (__int64)-1
 #  define open                       curlx_win32_open
 #  define fopen(fname,mode)          curlx_win32_fopen(fname, mode)
-   int curlx_win32_open(const char *filename, int oflag, ...);
-   int curlx_win32_stat(const char *path, struct_stat *buffer);
-   FILE *curlx_win32_fopen(const char *filename, const char *mode);
+CURL_EXTERN_EXT_API int curlx_win32_open(const char *filename, int oflag, ...);
+CURL_EXTERN_EXT_API int curlx_win32_stat(const char *path, struct_stat *buffer);
+CURL_EXTERN_EXT_API FILE *curlx_win32_fopen(const char *filename, const char *mode);
 #endif
 
 #ifdef __DJGPP__
