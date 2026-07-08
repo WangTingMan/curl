@@ -403,7 +403,7 @@ jobs:
           rm -f bin.7z
 
       - name: 'cache compiler (gcc ${{ matrix.env }})'
-        uses: actions/cache@1bd1e32a3bdc45362d1e726936510720a7c30a57 # v4
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
         id: cache-compiler
         with:
           path: ~\my-cache
